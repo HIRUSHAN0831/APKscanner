@@ -72,12 +72,13 @@ On Windows, you can also invoke the bundled wrapper script:
  / ___ \|  __/| . \\__ \ (_| (_| | | | | | | |  __/ |
 /_/   \_\_|   |_|\_\___/\___\__,_|_| |_|_| |_|\___|_|
 
-                 powered by Hirushan31.dev
+                 hirushanrajapaksha.dev
 ============================================================
   File       : sample.apk
   Size       : 2.45 MiB (2,569,011 B)
   Image      : 128 x 128 | Features: 128
-  Result     : LIKELY BENIGN
+  Result     : LIKELY BENIGN (91.4% confidence)
+  About      : Benign - Normal, non-malicious application.
 ============================================================
 Screening only. A benign prediction does not prove safety.
 ```
@@ -142,4 +143,4 @@ APKScanner/
 
 ## Author
 
-**Hirushan Rajapaksha** — [Hirushan31.dev](https://github.com/HIRUSHAN0831)
+**hirushanrajapaksha.dev** — [hirushanrajapaksha.dev](https://github.com/HIRUSHAN0831)

@@ -1,8 +1,8 @@
 [Setup]
 AppId=Hirushan.APKScanner
 AppName=APKScanner
-AppVersion=1.0
-AppPublisher=Hirushan Rajapaksha
+AppVersion=1.0.1
+AppPublisher= hirushanrajapaksha.dev
 DefaultDirName={localappdata}\Programs\APKScanner
 DisableDirPage=yes
 DisableProgramGroupPage=yes
